@@ -1,0 +1,31 @@
+{
+  "name": "Ad Astra \u2014 Your personal universe",
+  "short_name": "Ad Astra",
+  "description": "A quiet space to track your effort and grow towards the stars.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080e1d",
+  "theme_color": "#080e1d",
+  "icons": [
+    {
+      "src": "./icons/ad-astra-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/ad-astra-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/ad-astra.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
